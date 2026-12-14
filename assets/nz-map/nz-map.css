@@ -1,0 +1,35 @@
+/* 紐西蘭 New Zealand 行程地圖 section */
+.nzm-sec{scroll-margin-top:6rem;border-top:1px solid var(--color-line,#e4dccf);padding:3rem 0}
+.nzm-kicker{font-size:.875rem;color:var(--color-terra,#9a3412)}
+.nzm-title{margin-top:.25rem;font-size:1.875rem;line-height:2.25rem;color:var(--color-ink,#1c1915)}
+.nzm-sub{margin-top:.25rem;font-size:.875rem;color:var(--color-muted,#6f675e)}
+.nzm-views{display:flex;gap:.5rem;overflow-x:auto;margin-top:1rem;padding-bottom:.25rem}
+.nzm-btn{height:2.5rem;flex-shrink:0;border-radius:9999px;padding:0 1rem;font-size:.875rem;background:var(--color-sand,#efe6d6);color:var(--color-ink,#1c1915);border:0;cursor:pointer}
+.nzm-btn[aria-pressed="true"]{background:var(--color-ink,#1c1915);color:var(--color-paper,#f4efe6)}
+.nzm-map{margin-top:.75rem;height:min(72vh,640px);min-height:380px;border-radius:1rem;border:1px solid var(--color-line,#e4dccf);overflow:hidden;background:#e8eef0;z-index:0}
+.nzm-map .leaflet-control-layers{border-radius:.6rem;border:1px solid var(--color-line,#e4dccf)}
+.nzm-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.75rem;font-size:.8rem;color:var(--color-ink,#1c1915)}
+.nzm-legend span{display:inline-flex;align-items:center;gap:.35rem}
+.nzm-legend i{display:inline-block}
+.nzm-lg-line{width:26px;height:0;border-top:4px solid #9a3412}
+.nzm-lg-coach{width:26px;height:0;border-top:4px dashed #1e3a34}
+.nzm-lg-flight{width:26px;height:0;border-top:3px dashed #1d4ed8}
+.nzm-lg-ferry{width:26px;height:0;border-top:3px dotted #0e7490}
+.nzm-lg-opt{width:26px;height:0;border-top:3px dotted #9a3412;opacity:.6}
+.nzm-lg-dot{width:14px;height:14px;border-radius:50%;box-sizing:border-box}
+.nzm-list{margin-top:1rem;display:grid;gap:.75rem}
+@media (min-width:768px){.nzm-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nzm-day{border-radius:1rem;background:var(--color-card,#fffdf8);border:1px solid var(--color-line,#e4dccf);padding:.75rem .9rem}
+.nzm-day h4{font-size:.9rem;font-weight:700;color:var(--color-terra,#9a3412);display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+.nzm-day h4 button{font-size:.75rem;font-weight:500;border:1px solid var(--color-line,#e4dccf);border-radius:9999px;padding:.1rem .6rem;background:var(--color-sand,#efe6d6);cursor:pointer}
+.nzm-day ol{margin:.4rem 0 0;padding:0;list-style:none;font-size:.85rem}
+.nzm-day li{display:flex;gap:.45rem;align-items:flex-start;padding:.15rem 0;cursor:pointer}
+.nzm-day li:hover{text-decoration:underline}
+.nzm-day .nzm-leg{margin-top:.35rem;font-size:.75rem;color:var(--color-muted,#6f675e)}
+.nzm-pin{display:flex;align-items:center;justify-content:center;border-radius:50%;font:700 10px/1 "Noto Sans TC",sans-serif;box-sizing:border-box;box-shadow:0 1px 3px rgba(0,0,0,.35)}
+.nzm-pop{font:400 13px/1.45 "Noto Sans TC",sans-serif;color:#1c1915}
+.nzm-pop b{display:block;font-size:14px;margin-bottom:.15rem}
+.nzm-pop .nzm-badge{display:inline-block;border-radius:9999px;padding:0 .45rem;font-size:11px;margin-right:.25rem}
+.nzm-pop a{color:#9a3412;text-decoration:underline}
+.nzm-nav{display:inline-flex;align-items:center}
+.leaflet-tooltip.nzm-tip{font:500 11px/1.3 "Noto Sans TC",sans-serif;padding:2px 5px}
