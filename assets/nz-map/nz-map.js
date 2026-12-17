@@ -177,7 +177,7 @@
       var t = document.getElementById(SEC_ID);
       if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); if (history.replaceState) history.replaceState(null, '', '#nz-map'); }
     });
-    var dayBtn = Array.prototype.find.call(row.querySelectorAll('button'), function (b) { return b.textContent.trim() === '逐日'; });
+    var dayBtn = Array.prototype.find.call(row.querySelectorAll('button'), function (b) { return b.textContent.trim() === '行程追蹤'; }) || Array.prototype.find.call(row.querySelectorAll('button'), function (b) { return b.textContent.trim() === '逐日'; });
     if (dayBtn && dayBtn.nextSibling) row.insertBefore(a, dayBtn.nextSibling); else row.appendChild(a);
   }
 
@@ -192,7 +192,7 @@
       if (!sec || !nz.contains(sec)) {
         if (sec) sec.remove();
         sec = buildSection();
-        // 放喺「逐日」之後、「出發前要鎖」之前
+        // 放喺「逐日／行程追蹤」之後、「仍要處理」之前
         var aside = nz.querySelector('aside');
         var grid = aside ? aside.parentNode : null;
         if (grid && grid.parentNode === nz) nz.insertBefore(sec, grid.nextSibling); else nz.appendChild(sec);
