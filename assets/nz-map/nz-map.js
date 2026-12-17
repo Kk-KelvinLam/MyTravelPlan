@@ -187,6 +187,14 @@
     if (!nz) return;
     building = true;
     try {
+      var tracking = nz.getAttribute('data-lens') === 'track';
+      var navEl = document.querySelector('[data-nz-map-nav]');
+      if (tracking) {
+        var existing = document.getElementById(SEC_ID);
+        if (existing) existing.hidden = true;
+        if (navEl) navEl.hidden = true;
+        return;
+      }
       ensureNav(nz);
       var sec = document.getElementById(SEC_ID);
       if (!sec || !nz.contains(sec)) {
@@ -198,6 +206,9 @@
         if (grid && grid.parentNode === nz) nz.insertBefore(sec, grid.nextSibling); else nz.appendChild(sec);
         map = null;
       }
+      sec.hidden = false;
+      var navShown = document.querySelector('[data-nz-map-nav]');
+      if (navShown) navShown.hidden = false;
       initMap(sec);
       if (location.hash === '#nz-map' && !sec._scrolled) { sec._scrolled = true; setTimeout(function () { sec.scrollIntoView({ block: 'start' }); }, 200); }
     } finally { building = false; }
